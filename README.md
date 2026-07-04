@@ -68,12 +68,13 @@ Click "Settings".
 
 You can config the parameters of app:
 
-- Path - the folder which you want to be a menu.
-- Depth - the maxima scan depth of nested folder. It is recommended not to exceed 5.
+- Path - The folder which you want to be a menu.
+- Depth - The maxima scan depth of nested folder. It is recommended not to exceed 5.
+- Max Height - Set the shared maximum height of the Menu.
 - Exclude File - Filter based on the name at the end of the file. Filtered files will not appear in the menu. Multiple parameters can be separated by semicolons `;`.
 - Exclude Folder - Filter based on the name at the end of the folder. Filtered folders will not appear in the menu. Multiple parameters can be separated by semicolons `;`.
 
-![zm-2026-02-03-002946.png](img/zm-2026-02-03-002946.png)
+![zm-2026-07-04 225751.png](img/zm-2026-07-04 225751.png)
 
 > Settings
 
