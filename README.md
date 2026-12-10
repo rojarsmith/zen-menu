@@ -71,21 +71,26 @@ You can config the parameters of app:
 - Path - The folder which you want to be a menu.
 - Depth - The maxima scan depth of nested folder, from 1 to 4.
 - Max Height - Set the shared maximum height of the Menu.
+- Menu Position - On (default): the menu opens above the tray icon. Off: the menu opens in the bottom right corner of the screen.
 - Exclude File - Filter based on the name at the end of the file. Filtered files will not appear in the menu. Multiple parameters can be separated by semicolons `;`.
 - Exclude Folder - Filter based on the name at the end of the folder. Filtered folders will not appear in the menu. Multiple parameters can be separated by semicolons `;`.
 
-![zm-2026-07-04 225751.png](img/zm-2026-07-04 225751.png)
+![zm-2026-12-10-201920.png](img/zm-2026-12-10-201920.png)
 
 > Settings
 
+Changes are saved when you press Enter or close the Settings window.
 
 
-After config settings, left-click mouse and it shows the nested menu mapping to nested folder and files.
+
+After config settings, left-click the tray icon and it shows the nested menu mapping to nested folder and files.
 
 You can click any item and then the result depends on different types:
 
 - Folder - Open the windows explorer by path.
 - Files - Open the file with associated app.
+
+An item opens the same way as a double-click in Windows Explorer. For example, a shortcut to a disk image (`.vhdx`) mounts the disk, and Windows asks for the BitLocker password when the disk is encrypted.
 
 Enjoy 😁
 
