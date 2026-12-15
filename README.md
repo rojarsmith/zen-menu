@@ -60,7 +60,7 @@ Right-click mouse :
 - About - Information about app.
 - Exit - Exit app.
 
-![zm-2026-02-03-002728.png](img/zm-2026-02-03-002728.png)
+![zm-2026-12-15-231334.png](img/zm-2026-12-15-231334.png)
 
 > Tray Icon & right-click menu
 
